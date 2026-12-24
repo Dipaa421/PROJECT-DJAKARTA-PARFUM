@@ -1,0 +1,8 @@
+# Folder upload: jangan pernah menjalankan script dan hanya izinkan gambar.
+<IfModule mod_php.c>
+  php_flag engine off
+</IfModule>
+<FilesMatch "\.(php|phtml|phar|php[0-9]?|pl|py|cgi|sh)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes -ExecCGI
