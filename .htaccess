@@ -1,7 +1,9 @@
+# Nonaktifkan directory listing
 Options -Indexes
-<IfModule mod_authz_core.c>
-  <FilesMatch "(?i)(\.sql$|\.zip$|\.rar$|\.7z$|\.bak$|\.log$|\.env$)">
-    Require all denied
-  </FilesMatch>
-</IfModule>
 
+# Blokir eksekusi script di folder gambar
+<IfModule mod_authz_core.c>
+    <FilesMatch "(?i)\.(php|phtml|phar|php[0-9]?|pl|py|cgi|sh)$">
+        Require all denied
+    </FilesMatch>
+</IfModule>
