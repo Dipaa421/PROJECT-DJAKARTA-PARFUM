@@ -1,0 +1,11 @@
+DJAKARTA PARFUM — PAKET KATALOG MANUAL
+
+Baca docs/KATALOG_MANUAL_DRAFT.md terlebih dahulu.
+Import database/seed_katalog_manual.sql setelah schema database terpasang.
+File docs/KATALOG_MANUAL.csv berisi daftar 15 produk dan varian sebagai lembar referensi.
+
+PENTING:
+- Produk contoh bertanda DATA DEMO dan semua stok diset 0.
+- Harga/deskripsi berasal dari seed ilustrasi atau usulan; wajib diverifikasi.
+- Foto di uploads/products adalah ilustrasi demo, bukan foto resmi merek.
+- Jangan menerima pesanan sampai harga, stok, identitas produk/merek, dan foto sudah dikonfirmasi.
