@@ -1,0 +1,194 @@
+[
+ {
+  "file": "dp-cat-pria.jpg",
+  "alt": "Visual kategori pria",
+  "jenis": "kategori",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-cat-wanita.jpg",
+  "alt": "Visual kategori wanita",
+  "jenis": "kategori",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-cat-unisex.jpg",
+  "alt": "Visual kategori unisex",
+  "jenis": "kategori",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-cat-bodymist.jpg",
+  "alt": "Visual kategori bodymist",
+  "jenis": "kategori",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-cat-travel.jpg",
+  "alt": "Visual kategori travel",
+  "jenis": "kategori",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-cat-giftset.jpg",
+  "alt": "Visual kategori giftset",
+  "jenis": "kategori",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-cat-refill.jpg",
+  "alt": "Visual kategori refill",
+  "jenis": "kategori",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-cat-botol.jpg",
+  "alt": "Visual kategori botol",
+  "jenis": "kategori",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-aroma-citrus.jpg",
+  "alt": "Visual keluarga aroma citrus",
+  "jenis": "aroma",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-aroma-floral.jpg",
+  "alt": "Visual keluarga aroma floral",
+  "jenis": "aroma",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-aroma-fruity.jpg",
+  "alt": "Visual keluarga aroma fruity",
+  "jenis": "aroma",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-aroma-woody.jpg",
+  "alt": "Visual keluarga aroma woody",
+  "jenis": "aroma",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-aroma-sweet.jpg",
+  "alt": "Visual keluarga aroma sweet",
+  "jenis": "aroma",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-aroma-aquatic.jpg",
+  "alt": "Visual keluarga aroma aquatic",
+  "jenis": "aroma",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-aroma-fresh.jpg",
+  "alt": "Visual keluarga aroma fresh",
+  "jenis": "aroma",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-aroma-musky.jpg",
+  "alt": "Visual keluarga aroma musky",
+  "jenis": "aroma",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-aroma-spicy.jpg",
+  "alt": "Visual keluarga aroma spicy",
+  "jenis": "aroma",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-aroma-amber.jpg",
+  "alt": "Visual keluarga aroma amber",
+  "jenis": "aroma",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-aroma-aromatic.jpg",
+  "alt": "Visual keluarga aroma aromatic",
+  "jenis": "aroma",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-aroma-powdery.jpg",
+  "alt": "Visual keluarga aroma powdery",
+  "jenis": "aroma",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-aroma-green.jpg",
+  "alt": "Visual keluarga aroma green",
+  "jenis": "aroma",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-brand-mykonos.jpg",
+  "alt": "Banner brand Mykonos (visual ilustrasi)",
+  "jenis": "brand",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-brand-velixir.jpg",
+  "alt": "Banner brand Velixir (visual ilustrasi)",
+  "jenis": "brand",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-brand-bronsis.jpg",
+  "alt": "Banner brand Bro n Sis (visual ilustrasi)",
+  "jenis": "brand",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-brand-djp.jpg",
+  "alt": "Banner brand Djakarta Parfum (visual ilustrasi)",
+  "jenis": "brand",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-brand-nusantara.jpg",
+  "alt": "Banner brand Nusantara Scent Lab (visual ilustrasi)",
+  "jenis": "brand",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-brand-kotatua.jpg",
+  "alt": "Banner brand Kota Tua Atelier (visual ilustrasi)",
+  "jenis": "brand",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-brand-senja.jpg",
+  "alt": "Banner brand Senja Perfumery (visual ilustrasi)",
+  "jenis": "brand",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-hero-1.jpg",
+  "alt": "Hero Djakarta Parfum",
+  "jenis": "hero",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-hero-2.jpg",
+  "alt": "Hero koleksi wanita",
+  "jenis": "hero",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-promo-banner.jpg",
+  "alt": "Banner promo",
+  "jenis": "promo",
+  "status": "ilustrasi-demo"
+ },
+ {
+  "file": "dp-about.jpg",
+  "alt": "Tentang Djakarta Parfum",
+  "jenis": "about",
+  "status": "ilustrasi-demo"
+ }
+]

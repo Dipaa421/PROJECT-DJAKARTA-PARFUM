@@ -1,0 +1,74 @@
+/* Djakarta Parfum — design tokens bersama sisi pelanggan (dimuat oleh includes/navbar.php di semua halaman pelanggan).
+   Satu sumber nilai untuk warna, tipografi, radius, spasi, tinggi tombol, bayangan, border, focus ring, z-index.
+   Stylesheet lain (home.css, footer.css, shop.css, detail.css) merujuk token ini bertahap; alias lama (--hc-cream dst.)
+   di home.css tetap ada dan menunjuk ke token ini agar tampilan yang sudah benar tidak berubah.
+   Admin memakai admin.css sendiri dan sengaja tidak memakai token ini. */
+:root{
+  /* Warna: cream, beige, caramel, charcoal, hijau tua */
+  --hc-color-cream:#f2f0eb;
+  --hc-color-beige:#eae6df;
+  --hc-color-beige-2:#dfd9cc;
+  --hc-color-ink:#11100f;
+  --hc-color-ink-2:#1b1917;
+  --hc-color-caramel:#c2a572;
+  --hc-color-green:#1f5d46;
+  --hc-color-green-dark:#17493a;
+  --hc-color-text:#211e1a;
+  --hc-color-muted:#7d6c5e;
+  --hc-color-line:#dfd9cc;
+  --hc-color-surface:#ffffff;
+  --hc-color-danger:#b3392c;
+  --hc-color-success:#1f9d57;
+  --hc-color-warning:#caaa72;
+  /* Tipografi */
+  --hc-font-body:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;
+  --hc-font-display:Georgia,'Times New Roman',serif;
+  /* Radius */
+  --hc-radius-sm:10px;
+  --hc-radius-md:14px;
+  --hc-radius-lg:22px;
+  --hc-radius-pill:999px;
+  /* Spasi */
+  --hc-space-1:4px;--hc-space-2:8px;--hc-space-3:12px;--hc-space-4:16px;--hc-space-5:24px;--hc-space-6:32px;--hc-space-7:48px;
+  /* Tinggi kontrol (target sentuh >= 44px untuk tombol utama) */
+  --hc-control-h:44px;
+  --hc-control-h-sm:36px;
+  /* Bayangan & border */
+  --hc-shadow-sm:0 2px 10px rgba(17,16,15,.08);
+  --hc-shadow-md:0 6px 22px rgba(17,16,15,.09);
+  --hc-shadow-lg:0 12px 28px rgba(17,16,15,.14);
+  --hc-border:1px solid var(--hc-color-line);
+  /* Focus ring */
+  --hc-focus-ring:3px solid var(--hc-color-caramel);
+  --hc-focus-offset:2px;
+  /* z-index */
+  --hc-z-nav:1020;
+  --hc-z-dropdown:1030;
+  --hc-z-overlay:1050;
+  --hc-z-modal:1060;
+  --hc-z-toast:2000;
+  --hc-z-top:2100;
+  /* Offset anchor di bawah navbar sticky */
+  --hc-nav-offset:84px;
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ===== Pola komponen bersama (aditif, spesifisitas 0 lewat :where agar tidak menimpa style halaman) ===== */
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:var(--hc-focus-ring);outline-offset:var(--hc-focus-offset)}
+:where(button,input[type=submit],input[type=button]):disabled,:where([aria-disabled=true]){cursor:not-allowed}
+/* Input standar */
+.hc-input{display:block;width:100%;min-height:var(--hc-control-h);padding:0 var(--hc-space-4);border:1.5px solid var(--hc-color-line);border-radius:var(--hc-radius-sm);background:var(--hc-color-surface);color:var(--hc-color-text);font:inherit;transition:border-color .15s,box-shadow .15s}
+textarea.hc-input{padding:var(--hc-space-3) var(--hc-space-4);min-height:96px}
+.hc-input:hover{border-color:#d1c8b6}
+.hc-input:focus{border-color:var(--hc-color-caramel);outline:none;box-shadow:0 0 0 3px rgba(201,166,107,.3)}
+.hc-input[aria-invalid=true]{border-color:var(--hc-color-danger)}
+.hc-input:disabled{background:var(--hc-color-beige);color:var(--hc-color-muted)}
+/* Kartu standar */
+.hc-card{background:var(--hc-color-surface);border:var(--hc-border);border-radius:var(--hc-radius-lg);box-shadow:var(--hc-shadow-sm)}
+/* Status: loading / empty / error */
+.hc-state{display:flex;flex-direction:column;align-items:center;gap:var(--hc-space-2);padding:var(--hc-space-6) var(--hc-space-5);text-align:center;color:var(--hc-color-muted);border:1px dashed var(--hc-color-line);border-radius:var(--hc-radius-md);background:var(--hc-color-cream)}
+.hc-state strong{color:var(--hc-color-ink)}
+.hc-state-error{border-style:solid;border-color:#f0c7c1;background:#fdf1ef;color:var(--hc-color-danger)}
+.hc-spinner{width:20px;height:20px;border:2px solid var(--hc-color-line);border-top-color:var(--hc-color-green);border-radius:50%;animation:hcTokSpin .7s linear infinite}
+@keyframes hcTokSpin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.hc-spinner{animation-duration:1.8s}.hc-input{transition:none}}
